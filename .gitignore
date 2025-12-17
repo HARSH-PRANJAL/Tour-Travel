@@ -1,0 +1,40 @@
+# --- Swift / Xcode ---
+# Build artifacts
+.build/
+build/
+DerivedData/
+
+# Xcode Project settings
+*.xcodeproj/project.xcworkspace/
+!default.xcworkspace
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager
+.swiftpm/xcode/
+.swiftpm/configuration/
+
+# --- macOS System Files ---
+.DS_Store
+*.swp
+*.lock
+
+# --- Dependency Managers ---
+# If using CocoaPods
+Pods/
+Frameworks/
+
+# If using Carthage
+Carthage/Build/
+
+# --- Local Environment / Secrets ---
+.env
+.env.*
+*.apikey
+*.secret
+
+# --- Logs and Documentation ---
+*.log
+docs/
+
